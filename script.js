@@ -302,28 +302,28 @@ const departmentsData = [
           {
             "id": 25,
             "task_number": 9,
-            "question_text": "Укажите ряды, где пропущена одна и та же буква:\n1. загорелый, прикоснуться, росток\n2. блистательный, замирать, сочетание\n3. укоротить, поплавок, озарять\n4. примирять (врагов), замереть, удивительный\n5. равнина, пригарь, касательная",
+            "question_text": "Укажите ряды, где пропущена одна и та же буква:\n1. заг..релый, прик..снуться, р..сток\n2. бл..стательный, зам..рать, соч..тание\n3. ук..ротить, попл..вок, оз..рять\n4. прим..рять (врагов), зам..реть, уд..вительный\n5. р..внина, приг..рь, к..сательная",
             "answer": "15",
             "display_answer": "1, 5",
-            "explanation": "1 — О (исключение «росток»); 5 — А (исключения «равнина», «пригарь»).",
+            "explanation": "1 — О (загорелый, прикоснуться, исключение «росток»); 5 — А (исключения «равнина», «пригарь», касательная).",
             "check_mode": "digits_set"
           },
           {
             "id": 26,
             "task_number": 9,
-            "question_text": "Укажите ряды, где пропущена одна и та же буква:\n1. выращенный, слагаемое, заря\n2. вытереть, расстелить, удирать\n3. пловец, непромокаемый, уровень\n4. примерять (платье), седина, цепочка\n5. озарение, косогор, касаться",
+            "question_text": "Укажите ряды, где пропущена одна и та же буква:\n1. выр..щенный, сл..гаемое, з..ря\n2. выт..реть, расст..лить, уд..рать\n3. пл..вец, непром..каемый, ур..вень\n4. прим..рять (платье), с..дина, ц..почка\n5. оз..рение, к..согор, к..саться",
             "answer": "134",
             "display_answer": "1, 3, 4",
-            "explanation": "3 — О (исключения «пловец», «уровень»).",
+            "explanation": "1 — А; 3 — О (исключения «пловец», «уровень», непромокаемый); 4 — Е.",
             "check_mode": "digits_set"
           },
           {
             "id": 27,
             "task_number": 9,
-            "question_text": "Укажите ряды, где пропущена одна и та же буква:\n1. изложение, выскочка, ростовщик\n2. обжигать, вычитать, стиреть\n3. покаяние, украшение, обоняние\n4. скакать, промокашка, отрасль\n5. запереть, блестеть, прибирать",
+            "question_text": "Укажите ряды, где пропущена одна и та же буква:\n1. изл..жение, выск..чка, р..стовщик\n2. обж..гать, выч..тать, ст..рать\n3. пок..яние, укр..шение, об..няние\n4. ск..кать, пром..кашка, отр..сль\n5. зап..реть, бл..стеть, приб..рать",
             "answer": "12",
             "display_answer": "1, 2",
-            "explanation": "Проверьте чередующиеся корни (лаг-/лож-, скоч-, рост-, жиг-/чит-/тир-).",
+            "explanation": "1 — О (изложение, выскочка, исключение «ростовщик»); 2 — И (чередования с суффиксом -а-: обжигать, вычитать, стирать).",
             "check_mode": "digits_set"
           }
         ]
@@ -336,28 +336,28 @@ const departmentsData = [
           {
             "id": 28,
             "task_number": 10,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. пришкольный, приклеить, приморский\n2. безвкусный, издавать, разбежаться\n3. съезд, объявление, вьюга\n4. несговорчивый, сделать, испугаться\n5. разыскать, безынтересный, сверхинтересный",
-            "answer": "12",
-            "display_answer": "1, 2",
-            "explanation": "1 — при-; 2 — з- перед звонким согласным.",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. пр..школьный, пр..клеить, пр..морский\n2. бе..вкусный, и..давать, ра..бежаться\n3. с..езд, об..явление, в..юга\n4. не..говорчивый, ..делать, и..пугаться\n5. раз..скать, без..нтересный, сверх..нтересный",
+            "answer": "124",
+            "display_answer": "1, 2, 4",
+            "explanation": "1 — И (при-); 2 — З (перед звонкими); 4 — С (неизменяемая приставка «с-» в «несговорчивый», «сделать» и «ис-» перед глухой «п» в «испугаться»).",
             "check_mode": "digits_set"
           },
           {
             "id": 29,
             "task_number": 10,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. премудрый, преграда, преступник\n2. бесшумный, вспомнить, расцвести\n3. подпись, побежать, прадедушка\n4. предыдущий, дезинфекция, сыграть\n5. межъярусный, субъект, инъекция",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. пр..мудрый, пр..града, пр..ступник\n2. бе..шумный, в..помнить, ра..цвести\n3. п..дпись, п..бежать, пр..дедушка\n4. пред..дущий, дез..нфекция, с..грать\n5. меж..ярусный, суб..ект, ин..екция",
             "answer": "125",
             "display_answer": "1, 2, 5",
-            "explanation": "1 — пре-; 2 — с- перед глухим; 5 — разделительный ъ.",
+            "explanation": "1 — Е (пре-); 2 — С (перед глухими); 5 — Ъ (разделительный твёрдый знак).",
             "check_mode": "digits_set"
           },
           {
             "id": 30,
             "task_number": 10,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. приоткрыть, присесть, причудливый\n2. надстроить, забросить, подарить\n3. возглавить, низвергать, чрезмерный\n4. преследовать, привратник, прекрасный\n5. соловьи, воробьи, барьер",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. пр..открыть, пр..сесть, пр..чудливый\n2. н..дстроить, з..бросить, п..дарить\n3. во..главить, ни..вергать, чре..мерный\n4. пр..следовать, пр..вратник, пр..красный\n5. солов..и, вороб..и, бар..ер",
             "answer": "135",
             "display_answer": "1, 3, 5",
-            "explanation": "1 — при-; 3 — з-; 5 — разделительный ь внутри корня.",
+            "explanation": "1 — И (при-); 3 — З (перед звонкими); 5 — Ь (разделительный мягкий знак внутри корня).",
             "check_mode": "digits_set"
           }
         ]
@@ -370,28 +370,28 @@ const departmentsData = [
           {
             "id": 31,
             "task_number": 11,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. затмевать, сиреневый, ключевой\n2. опрометчивый, заносчивый, милостивый\n3. настаивать, развеивать, потчевать\n4. орешек, замочек, горошек\n5. танцевать, ночевать, советовать",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. затм..вать, сирен..вый, ключ..вой\n2. опрометч..вый, заносч..вый, милост..вый\n3. наста..вать, разве..вать, потч..вать\n4. ореш..к, замоч..к, горош..к\n5. танц..вать, ноч..вать, совет..вать",
             "answer": "124",
             "display_answer": "1, 2, 4",
-            "explanation": "1 — е; 2 — и; 4 — е (выпадает при склонении).",
+            "explanation": "1 — Е; 2 — И (-чив- и исключение «милостивый»); 4 — Е (выпадает при склонении).",
             "check_mode": "digits_set"
           },
           {
             "id": 32,
             "task_number": 11,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. лимоновый, плюшевый, кумачовый\n2. улыбчивый, доверчивый, вкрадчивый\n3. красивенький, беленький, синенький\n4. заведовать, командовать, проповедовать\n5. фланелевый, форелевый, фасолевый",
-            "answer": "245",
-            "display_answer": "2, 4, 5",
-            "explanation": "2 — и (-чив-); 4 — ова; 5 — е (без ударения).",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. лимон..вый, плюш..вый, кумач..вый\n2. улыбч..вый, доверч..вый, вкрадч..вый\n3. красив..нький, бел..нький, син..нький\n4. завед..вать, команд..вать, проповед..вать\n5. фланел..вый, форел..вый, фасол..вый",
+            "answer": "2345",
+            "display_answer": "2, 3, 4, 5",
+            "explanation": "2 — И (-чив-); 3 — Е (-еньк-); 4 — О (-ова-); 5 — Е (без ударения).",
             "check_mode": "digits_set"
           },
           {
             "id": 33,
             "task_number": 11,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. претерпевать, продлевать, застревать\n2. обидеться, зависеть, клеить\n3. парчовый, камышовый, ежовый\n4. усидчивый, находчивый, переменчивый\n5. врачевать, корчевать, кольцевать",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. претерп..вать, продл..вать, застр..вать\n2. обид..ться, завис..ть, кле..ть\n3. парч..вый, камыш..вый, еж..вый\n4. усидч..вый, находч..вый, переменч..вый\n5. врач..вать, корч..вать, кольц..вать",
             "answer": "1345",
             "display_answer": "1, 3, 4, 5",
-            "explanation": "1 — е; 3 — о (под ударением); 4 — и (-чив-); 5 — ева.",
+            "explanation": "1 — Е; 3 — О (под ударением); 4 — И (-чив-); 5 — Е (-ева-).",
             "check_mode": "digits_set"
           }
         ]
@@ -404,28 +404,28 @@ const departmentsData = [
           {
             "id": 34,
             "task_number": 12,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. колющий, они борются\n2. видимый, он дышит\n3. строящий, они клеят\n4. читаемый, он стелет\n5. услышанный, заклеенный",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. кол..щий, они бор..тся\n2. вид..мый, он дыш..т\n3. стро..щий, они кле..т\n4. чита..мый, он стел..т\n5. услыш..нный, закле..нный",
             "answer": "1234",
             "display_answer": "1, 2, 3, 4",
-            "explanation": "Сравните спряжения глаголов и гласные перед -нн-.",
+            "explanation": "1 — Ю (I спр.); 2 — И (II спр., исключения); 3 — Я (II спр.); 4 — Е (I спр., стелить — искл.); 5 — А и Е.",
             "check_mode": "digits_set"
           },
           {
             "id": 35,
             "task_number": 12,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. гонимый, он вертит\n2. тающий, они сеют\n3. раскаявшийся, навеянный\n4. он зависит, зависимый\n5. они пилят, дремлющий",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. гон..мый, он верт..т\n2. та..щий, они се..т\n3. раска..вшийся, наве..нный\n4. он завис..т, завис..мый\n5. они пил..т, дремл..щий",
             "answer": "1234",
             "display_answer": "1, 2, 3, 4",
-            "explanation": "Сравните спряжения глаголов и гласные перед -вш-/-нн-.",
+            "explanation": "1 — И (II спр.); 2 — Ю (I спр.); 3 — Я (от раскаяться, навеять); 4 — И (II спр., зависеть — искл.); 5 — Я и Ю.",
             "check_mode": "digits_set"
           },
           {
             "id": 36,
             "task_number": 12,
-            "question_text": "Укажите ряды с одной и той же буквой:\n1. выкачанная (нефть), замешанный (в преступлении)\n2. застреленный, высушенный\n3. они терпят, слышащий\n4. он бредит, движимый\n5. посеянный, растаявший",
+            "question_text": "Укажите ряды с одной и той же буквой:\n1. выкач..нная (нефть), замеш..нный (в преступлении)\n2. застрел..нный, высуш..нный\n3. они терп..т, слыш..щий\n4. он бред..т, движ..мый\n5. посе..нный, раста..вший",
             "answer": "1245",
             "display_answer": "1, 2, 4, 5",
-            "explanation": "Сравните гласные перед -нн- и личные окончания глаголов.",
+            "explanation": "1 — А (выкачать, замешать); 2 — Е (застрелить, высушить → -енн-); 4 — И (II спр., движимый — искл.); 5 — Я (посеять, растаять).",
             "check_mode": "digits_set"
           }
         ]
@@ -506,10 +506,10 @@ const departmentsData = [
           {
             "id": 43,
             "task_number": 15,
-            "question_text": "Укажите все цифры, на месте которых пишется НН:\nНа столе стояла глиня(1)ая ваза, наполнен(2)ая свежесреза(3)ыми садовыми цветами, а рядом лежала серебря(4)ая ложка.",
+            "question_text": "Укажите все цифры, на месте которых пишется НН:\nНа столе стояла глиня(1)ая ваза, наполне(2)ая свежесреза(3)ыми садовыми цветами, а рядом лежала серебря(4)ая ложка.",
             "answer": "23",
             "display_answer": "2, 3",
-            "explanation": "1, 4 — суффикс -ян- (одна Н); 2, 3 — причастия сов. вида (НН).",
+            "explanation": "1, 4 — суффикс -ян- (одна Н); 2, 3 — причастия совершенного вида (НН).",
             "check_mode": "digits_set"
           },
           {
@@ -926,7 +926,6 @@ const departmentsData = [
   }
 ];
 
-const departmentsView = document.getElementById('departments-view');
 const departmentDetail = document.getElementById('department-detail');
 const detailRange = document.getElementById('detail-range');
 const detailTitle = document.getElementById('detail-title');
@@ -954,16 +953,19 @@ const modalSearchWrap = document.getElementById('modal-search-wrap');
 const modalSearch = document.getElementById('modal-search');
 
 // Состояние тренажёра
-const STORAGE_ERRORS = 'ege_codex_error_ids';
-const STORAGE_SEEN = 'ege_codex_seen_by_num';
+const STORAGE_ERRORS = 'ege_codex_pages_error_ids';
+const STORAGE_SEEN = 'ege_codex_pages_seen_by_num';
+const TASKS_JSON_URL = './tasks.json';
 
-let apiAvailable = false;
-let dbCounts = {};
+let jsonLoaded = false;
+let tasksByNum = new Map();     // 1..26 -> array of normalized task objects
+let allTasksById = new Map();   // stableId -> task object
+let lastShownByNum = new Map(); // num -> Set of currently shown IDs
+let totalTasksCount = 0;
+
 let savedScrollY = 0;
 let sessionCorrect = 0;
 let sessionWrong = 0;
-let currentMode = 'departments'; // 'departments' | 'department' | 'exam' | 'errors'
-let currentDept = null;
 const answeredMap = new Map(); // id -> 'correct' | 'wrong'
 
 // Быстрый справочник всех 26 заданий по номеру
@@ -973,6 +975,104 @@ departmentsData.forEach((dept) => {
     taskMetaMap.set(t.num, t);
   });
 });
+
+// Стабильный положительный ID по номеру и тексту (нужно, так как бэкап из admin.php не содержит поле id)
+function computeStableId(taskNumber, questionText) {
+  const str = `${taskNumber}::${String(questionText || '').trim()}`;
+  let hash = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    hash ^= str.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  const positive = hash >>> 0;
+  return positive === 0 ? 1 : positive;
+}
+
+function normalizeTaskRecord(raw, usedIds) {
+  if (!raw || typeof raw !== 'object') return null;
+  const num = Number(raw.task_number);
+  const q = String(raw.question_text ?? '').trim();
+  if (!Number.isInteger(num) || num < 1 || num > 26 || !q) return null;
+
+  const rawMode = String(raw.check_mode ?? 'exact_multi').trim();
+  const checkMode = (rawMode === 'digits_set' || rawMode === 'exact_multi' || rawMode === 'self')
+    ? rawMode
+    : 'exact_multi';
+
+  const answer = String(raw.answer ?? '').trim();
+  const displayAnswer = String(raw.display_answer ?? '').trim() || (answer ? answer.replace(/\|/g, ' / ') : '');
+  const explanation = String(raw.explanation ?? '').trim();
+
+  let id = Number(raw.id);
+  if (!Number.isInteger(id) || id <= 0) {
+    id = computeStableId(num, q);
+  }
+  while (usedIds.has(id)) {
+    id = id + 1;
+  }
+  usedIds.add(id);
+
+  return {
+    id,
+    task_number: num,
+    question_text: q,
+    answer,
+    display_answer: displayAnswer,
+    explanation,
+    check_mode: checkMode
+  };
+}
+
+function indexTaskPool(rawList) {
+  const nextByNum = new Map();
+  const nextById = new Map();
+  const usedIds = new Set();
+
+  for (let i = 1; i <= 26; i++) {
+    nextByNum.set(i, []);
+  }
+
+  let count = 0;
+  rawList.forEach((raw) => {
+    const item = normalizeTaskRecord(raw, usedIds);
+    if (!item) return;
+    nextByNum.get(item.task_number).push(item);
+    nextById.set(item.id, item);
+    count++;
+  });
+
+  tasksByNum = nextByNum;
+  allTasksById = nextById;
+  totalTasksCount = count;
+}
+
+function buildEmbeddedFallbackList() {
+  const list = [];
+  departmentsData.forEach((dept) => {
+    dept.tasks.forEach((task) => {
+      task.examples.forEach((ex) => {
+        list.push({
+          task_number: ex.task_number,
+          question_text: ex.question_text,
+          answer: ex.answer,
+          display_answer: ex.display_answer,
+          explanation: ex.explanation,
+          check_mode: ex.check_mode
+        });
+      });
+    });
+  });
+  return list;
+}
+
+function shuffleCopy(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
 
 function loadIdSet(key) {
   try {
@@ -992,8 +1092,6 @@ function saveIdSet(key, setObj) {
   }
 }
 
-let errorIds = loadIdSet(STORAGE_ERRORS);
-
 function loadSeenMap() {
   try {
     const raw = JSON.parse(localStorage.getItem(STORAGE_SEEN) || '{}');
@@ -1012,6 +1110,7 @@ function saveSeenMap(mapObj) {
   }
 }
 
+let errorIds = loadIdSet(STORAGE_ERRORS);
 let seenByNum = loadSeenMap();
 
 function getSeenForNum(num) {
@@ -1025,7 +1124,7 @@ function markSeen(num, id) {
   const key = String(num);
   const set = new Set(getSeenForNum(num));
   set.add(id);
-  seenByNum[key] = Array.from(set).slice(-300);
+  seenByNum[key] = Array.from(set).slice(-500);
   saveSeenMap(seenByNum);
 }
 
@@ -1069,23 +1168,34 @@ function isAnswerCorrect(userRaw, item) {
   return uText !== '' && variants.includes(uText);
 }
 
-// Проверка связи с PHP + MySQL API
-async function checkBackendStats() {
+// Загрузка базы заданий из ./tasks.json (с запасным переходом на встроенные 78 примеров)
+async function loadTasksDatabase() {
+  // Сразу индексируем встроенную базу, чтобы интерфейс был готов мгновенно
+  indexTaskPool(buildEmbeddedFallbackList());
+
   try {
-    const res = await fetch('api/get_tasks.php?mode=stats', { cache: 'no-store' });
+    const res = await fetch(TASKS_JSON_URL, { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const data = await res.json();
-    if (!data.ok) throw new Error(data.error || 'DB error');
+    if (!Array.isArray(data) || data.length === 0) {
+      throw new Error('tasks.json должен быть непустым JSON-массивом');
+    }
 
-    apiAvailable = true;
-    dbCounts = data.counts || {};
-    dbStatusEl.textContent = `● MySQL подключена • Заданий в базе: ${data.total}`;
+    indexTaskPool(data);
+    if (totalTasksCount === 0) {
+      throw new Error('В tasks.json не найдено корректных заданий');
+    }
+
+    jsonLoaded = true;
+    dbStatusEl.textContent = `● База tasks.json подключена • Заданий: ${totalTasksCount}`;
     dbStatusEl.className = 'db-status db-online';
   } catch {
-    apiAvailable = false;
-    dbStatusEl.textContent = '○ Офлайн-режим (встроенные 78 примеров). Для базы MySQL откройте через Open Server.';
+    jsonLoaded = false;
+    indexTaskPool(buildEmbeddedFallbackList());
+    dbStatusEl.textContent = `○ Локальный режим • Встроенных примеров: ${totalTasksCount} (на GitHub Pages подтянется tasks.json)`;
     dbStatusEl.className = 'db-status db-offline';
   }
+
   renderDepartments();
 }
 
@@ -1098,7 +1208,8 @@ function renderDepartments() {
     card.className = 'department-card';
 
     const totalInDept = dept.tasks.reduce((sum, t) => {
-      return sum + (apiAvailable ? (dbCounts[t.num] || 0) : t.examples.length);
+      const pool = tasksByNum.get(t.num) || [];
+      return sum + pool.length;
     }, 0);
 
     const ideasListHtml = dept.tasks
@@ -1293,35 +1404,54 @@ function createExampleBox(item, labelText, onStatusChange) {
   return box;
 }
 
-// Загрузка случайных заданий для конкретного номера (из MySQL или fallback)
-async function loadExamplesForTask(task, forceFresh) {
-  if (!apiAvailable) {
-    const copy = [...task.examples];
-    if (forceFresh) {
-      copy.sort(() => Math.random() - 0.5);
-    }
-    return { tasks: copy, cycled: false, total: copy.length };
+// Случайная выборка 3 заданий для конкретного номера из tasks.json
+function pickExamplesForTask(taskNum, limit = 3, forceFresh = false) {
+  const pool = tasksByNum.get(taskNum) || [];
+  if (pool.length === 0) {
+    return { tasks: [], cycled: false, total: 0 };
   }
 
-  const seenList = getSeenForNum(task.num);
-  const excludeParam = forceFresh && seenList.length > 0
-    ? '&exclude=' + seenList.join(',')
-    : '';
-  const url = `api/get_tasks.php?num=${task.num}&limit=3${excludeParam}`;
-
-  try {
-    const res = await fetch(url, { cache: 'no-store' });
-    const data = await res.json();
-    if (!data.ok) throw new Error(data.error || 'Error');
-    if (data.cycled) {
-      // Полностью сбрасываем просмотренные ID только для этого номера, чтобы начался чистый круг
-      seenByNum[String(task.num)] = [];
-      saveSeenMap(seenByNum);
-    }
-    return { tasks: data.tasks, cycled: Boolean(data.cycled), total: data.total_for_num || data.tasks.length };
-  } catch {
-    return { tasks: task.examples, cycled: false, total: task.examples.length };
+  if (!forceFresh) {
+    const selected = shuffleCopy(pool).slice(0, limit);
+    lastShownByNum.set(taskNum, new Set(selected.map((x) => x.id)));
+    return { tasks: selected, cycled: false, total: pool.length };
   }
+
+  const seenSet = new Set(getSeenForNum(taskNum));
+  const lastShown = lastShownByNum.get(taskNum) || new Set();
+  const unseen = pool.filter((item) => !seenSet.has(item.id));
+  let cycled = false;
+  let picked = [];
+
+  if (unseen.length === 0) {
+    cycled = seenSet.size > 0;
+    seenByNum[String(taskNum)] = [];
+    saveSeenMap(seenByNum);
+
+    const freshPool = pool.filter((item) => !lastShown.has(item.id));
+    picked = shuffleCopy(freshPool.length > 0 ? freshPool : pool).slice(0, limit);
+    if (picked.length < limit && pool.length > picked.length) {
+      const pickedIds = new Set(picked.map((x) => x.id));
+      const extras = shuffleCopy(pool.filter((item) => !pickedIds.has(item.id))).slice(0, limit - picked.length);
+      picked = picked.concat(extras);
+    }
+  } else {
+    const unseenFresh = shuffleCopy(unseen.filter((item) => !lastShown.has(item.id)));
+    picked = unseenFresh.slice(0, limit);
+    if (picked.length < limit) {
+      const pickedIds = new Set(picked.map((x) => x.id));
+      const restUnseen = shuffleCopy(unseen.filter((item) => !pickedIds.has(item.id)));
+      picked = picked.concat(restUnseen.slice(0, limit - picked.length));
+    }
+    if (picked.length < limit && pool.length > picked.length) {
+      const pickedIds = new Set(picked.map((x) => x.id));
+      const restPool = shuffleCopy(pool.filter((item) => !pickedIds.has(item.id)));
+      picked = picked.concat(restPool.slice(0, limit - picked.length));
+    }
+  }
+
+  lastShownByNum.set(taskNum, new Set(picked.map((x) => x.id)));
+  return { tasks: picked, cycled, total: pool.length };
 }
 
 // Отрисовка карточки задания (внутри отдела)
@@ -1386,7 +1516,7 @@ function renderTaskCard(task, initialData) {
     if (!items.length) {
       const empty = document.createElement('div');
       empty.className = 'empty-state';
-      empty.textContent = 'Для этого номера пока нет заданий в базе. Добавьте их через админ-панель.';
+      empty.textContent = 'Для этого номера пока нет заданий в tasks.json.';
       grid.appendChild(empty);
       return;
     }
@@ -1397,15 +1527,10 @@ function renderTaskCard(task, initialData) {
 
   fillGrid(initialData.tasks, initialData.cycled);
 
-  refreshBtn.addEventListener('click', async () => {
-    refreshBtn.disabled = true;
-    const oldText = refreshBtn.textContent;
-    refreshBtn.textContent = 'Загрузка...';
-    const fresh = await loadExamplesForTask(task, true);
+  refreshBtn.addEventListener('click', () => {
+    const fresh = pickExamplesForTask(task.num, 3, true);
     dbBadge.textContent = `В базе: ${fresh.total}`;
     fillGrid(fresh.tasks, fresh.cycled);
-    refreshBtn.textContent = oldText;
-    refreshBtn.disabled = false;
   });
 
   taskCard.appendChild(header);
@@ -1422,9 +1547,7 @@ function resetSessionCounters() {
 }
 
 // Открытие отдела
-async function openDepartment(dept) {
-  currentMode = 'department';
-  currentDept = dept;
+function openDepartment(dept) {
   resetSessionCounters();
 
   detailRange.textContent = dept.range;
@@ -1434,21 +1557,19 @@ async function openDepartment(dept) {
   refreshSpecialBtn.classList.add('hidden');
   clearErrorsBtn.classList.add('hidden');
 
-  tasksContainer.innerHTML = '<div class="empty-state">Загрузка заданий из базы...</div>';
+  tasksContainer.innerHTML = '';
+  dept.tasks.forEach((task) => {
+    const initial = pickExamplesForTask(task.num, 3, false);
+    tasksContainer.appendChild(renderTaskCard(task, initial));
+  });
+
   departmentsView.classList.add('hidden');
   departmentDetail.classList.remove('hidden');
   window.scrollTo({ top: 0, behavior: 'smooth' });
-
-  const results = await Promise.all(dept.tasks.map((task) => loadExamplesForTask(task, false)));
-  tasksContainer.innerHTML = '';
-  dept.tasks.forEach((task, idx) => {
-    tasksContainer.appendChild(renderTaskCard(task, results[idx]));
-  });
 }
 
 // Режим «Полный вариант» (по 1 случайному заданию на каждый номер 1–26)
-async function openExamMode() {
-  currentMode = 'exam';
+function openExamMode() {
   resetSessionCounters();
 
   detailRange.textContent = 'Тренировка • Задания 1–26';
@@ -1458,34 +1579,13 @@ async function openExamMode() {
   refreshSpecialBtn.classList.remove('hidden');
   clearErrorsBtn.classList.add('hidden');
 
-  tasksContainer.innerHTML = '<div class="empty-state">Собираем вариант...</div>';
-  departmentsView.classList.add('hidden');
-  departmentDetail.classList.remove('hidden');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-
-  let items = [];
-  if (apiAvailable) {
-    try {
-      const res = await fetch('api/get_tasks.php?mode=exam', { cache: 'no-store' });
-      const data = await res.json();
-      if (data.ok) items = data.tasks;
-    } catch {
-      items = [];
-    }
-  }
-
-  if (!items.length) {
-    departmentsData.forEach((dept) => {
-      dept.tasks.forEach((task) => {
-        const ex = task.examples[Math.floor(Math.random() * task.examples.length)];
-        if (ex) items.push(ex);
-      });
-    });
-  }
-
   tasksContainer.innerHTML = '';
-  items.forEach((item) => {
-    const meta = taskMetaMap.get(item.task_number);
+  for (let num = 1; num <= 26; num++) {
+    const pool = tasksByNum.get(num) || [];
+    if (!pool.length) continue;
+    const item = pool[Math.floor(Math.random() * pool.length)];
+    const meta = taskMetaMap.get(num);
+
     const taskCard = document.createElement('div');
     taskCard.className = 'task-card';
 
@@ -1493,8 +1593,8 @@ async function openExamMode() {
     header.className = 'task-header';
     const titleWrap = document.createElement('div');
     titleWrap.className = 'task-title-wrap';
-    titleWrap.innerHTML = `<span class="task-num">№${item.task_number}</span><h3 class="task-title"></h3>`;
-    titleWrap.querySelector('h3').textContent = meta ? meta.title : `Задание ${item.task_number}`;
+    titleWrap.innerHTML = `<span class="task-num">№${num}</span><h3 class="task-title"></h3>`;
+    titleWrap.querySelector('h3').textContent = meta ? meta.title : `Задание ${num}`;
 
     const ruleBtn = document.createElement('button');
     ruleBtn.type = 'button';
@@ -1507,17 +1607,20 @@ async function openExamMode() {
 
     const grid = document.createElement('div');
     grid.className = 'examples-grid';
-    grid.appendChild(createExampleBox(item, `Задание №${item.task_number}`));
+    grid.appendChild(createExampleBox(item, `Задание №${num}`));
 
     taskCard.appendChild(header);
     taskCard.appendChild(grid);
     tasksContainer.appendChild(taskCard);
-  });
+  }
+
+  departmentsView.classList.add('hidden');
+  departmentDetail.classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 // Режим «Работа над ошибками»
-async function openErrorsMode() {
-  currentMode = 'errors';
+function openErrorsMode() {
   resetSessionCounters();
 
   detailRange.textContent = 'Повторение';
@@ -1527,70 +1630,56 @@ async function openErrorsMode() {
   refreshSpecialBtn.classList.add('hidden');
   clearErrorsBtn.classList.toggle('hidden', errorIds.size === 0);
 
-  tasksContainer.innerHTML = '<div class="empty-state">Загрузка заданий...</div>';
-  departmentsView.classList.add('hidden');
-  departmentDetail.classList.remove('hidden');
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  tasksContainer.innerHTML = '';
+  const items = [];
+  errorIds.forEach((id) => {
+    const found = allTasksById.get(id);
+    if (found) items.push(found);
+  });
+  items.sort((a, b) => (a.task_number - b.task_number) || (a.id - b.id));
 
-  if (errorIds.size === 0) {
-    tasksContainer.innerHTML = '<div class="empty-state">Пока ошибок нет! Прорешайте задания в отделах или в «Полном варианте».</div>';
-    return;
-  }
-
-  let items = [];
-  if (apiAvailable) {
-    try {
-      const res = await fetch(`api/get_tasks.php?ids=${Array.from(errorIds).join(',')}`, { cache: 'no-store' });
-      const data = await res.json();
-      if (data.ok) items = data.tasks;
-    } catch {
-      items = [];
-    }
+  if (!items.length) {
+    const empty = document.createElement('div');
+    empty.className = 'empty-state';
+    empty.textContent = errorIds.size === 0
+      ? 'Пока ошибок нет! Прорешайте задания в отделах или в «Полном варианте».'
+      : 'Сохранённые задания не найдены в текущем tasks.json (возможно, их текст был изменён или удалён).';
+    tasksContainer.appendChild(empty);
   } else {
-    departmentsData.forEach((d) => {
-      d.tasks.forEach((t) => {
-        t.examples.forEach((ex) => {
-          if (errorIds.has(ex.id)) items.push(ex);
-        });
-      });
+    items.forEach((item) => {
+      const meta = taskMetaMap.get(item.task_number);
+      const taskCard = document.createElement('div');
+      taskCard.className = 'task-card';
+
+      const header = document.createElement('div');
+      header.className = 'task-header';
+      const titleWrap = document.createElement('div');
+      titleWrap.className = 'task-title-wrap';
+      titleWrap.innerHTML = `<span class="task-num">№${item.task_number}</span><h3 class="task-title"></h3>`;
+      titleWrap.querySelector('h3').textContent = meta ? meta.title : `Задание ${item.task_number}`;
+
+      const ruleBtn = document.createElement('button');
+      ruleBtn.type = 'button';
+      ruleBtn.className = 'rule-btn';
+      ruleBtn.textContent = '📜 Открыть правило';
+      if (meta) ruleBtn.addEventListener('click', () => openRuleModal(meta));
+
+      header.appendChild(titleWrap);
+      header.appendChild(ruleBtn);
+
+      const grid = document.createElement('div');
+      grid.className = 'examples-grid';
+      grid.appendChild(createExampleBox(item, `Задание №${item.task_number} • Повторение`));
+
+      taskCard.appendChild(header);
+      taskCard.appendChild(grid);
+      tasksContainer.appendChild(taskCard);
     });
   }
 
-  tasksContainer.innerHTML = '';
-  if (!items.length) {
-    tasksContainer.innerHTML = '<div class="empty-state">Сохранённые задания не найдены (возможно, они были удалены из базы).</div>';
-    return;
-  }
-
-  items.forEach((item) => {
-    const meta = taskMetaMap.get(item.task_number);
-    const taskCard = document.createElement('div');
-    taskCard.className = 'task-card';
-
-    const header = document.createElement('div');
-    header.className = 'task-header';
-    const titleWrap = document.createElement('div');
-    titleWrap.className = 'task-title-wrap';
-    titleWrap.innerHTML = `<span class="task-num">№${item.task_number}</span><h3 class="task-title"></h3>`;
-    titleWrap.querySelector('h3').textContent = meta ? meta.title : `Задание ${item.task_number}`;
-
-    const ruleBtn = document.createElement('button');
-    ruleBtn.type = 'button';
-    ruleBtn.className = 'rule-btn';
-    ruleBtn.textContent = '📜 Открыть правило';
-    if (meta) ruleBtn.addEventListener('click', () => openRuleModal(meta));
-
-    header.appendChild(titleWrap);
-    header.appendChild(ruleBtn);
-
-    const grid = document.createElement('div');
-    grid.className = 'examples-grid';
-    grid.appendChild(createExampleBox(item, `Задание №${item.task_number} • Повторение`));
-
-    taskCard.appendChild(header);
-    taskCard.appendChild(grid);
-    tasksContainer.appendChild(taskCard);
-  });
+  departmentsView.classList.add('hidden');
+  departmentDetail.classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 examModeBtn.addEventListener('click', openExamMode);
@@ -1605,13 +1694,9 @@ clearErrorsBtn.addEventListener('click', () => {
 
 // Возврат к списку отделов
 backBtn.addEventListener('click', () => {
-  currentMode = 'departments';
   departmentDetail.classList.add('hidden');
   departmentsView.classList.remove('hidden');
   window.scrollTo({ top: 0, behavior: 'smooth' });
-  if (apiAvailable) {
-    checkBackendStats();
-  }
 });
 
 // Модальное окно с подробным правилом (с корректной фиксацией скролла для iOS Safari)
@@ -1673,5 +1758,4 @@ document.addEventListener('keydown', (e) => {
 
 // Инициализация
 updateErrorsCounter();
-renderDepartments();
-checkBackendStats();
+loadTasksDatabase();
